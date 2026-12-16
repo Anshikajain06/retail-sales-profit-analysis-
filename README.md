@@ -2,8 +2,12 @@
 
 An end-to-end data analyst project built in Microsoft Excel: cleaning a retail sales dataset, calculating key metrics, answering business questions with Pivot Tables, and presenting everything in an interactive dashboard.
 
-![Dashboard](images/dashboard.png)
+![Dashboard](image.png)
+## Pivot Tables
 
+![Pivot Table ](pivot.png)
+
+![Pivot Table ](pivot%202.png)
 ## Objective
 
 Analyse a retail sales dataset (8,399 order lines, Jan 2009 to Dec 2012) to find out:
