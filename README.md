@@ -99,4 +99,4 @@ retail-sales-profit-analysis/
 
 **Anshika Jain**
 B.Tech CSE (Artificial Intelligence), Teerthanker Mahaveer University
-[LinkedIn](https://www.linkedin.com/in/anshika-jain-0b1781326) | anshikajain203@gmail.com
+anshikajain203@gmail.com
